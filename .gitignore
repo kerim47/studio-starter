@@ -1,0 +1,55 @@
+# Ortam ve sırlar
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.rota-key
+secrets/
+
+# Kişisel belgeler
+*Ogrenci*
+*Transkript*
+*Kimlik*
+*Pasaport*
+
+# Python / Node / Render çıktıları
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.remotion/
+.cache/
+
+# Büyük medya ve geçici dosyalar
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.tar.gz
+*.zip
+
+# Arşiv ve yerel deneyler
+archive/*
+!archive/.gitkeep
+sandbox/*
+!sandbox/.gitkeep
+tmp/
+
+# Kanal içerikleri depo dışında yaşar (groups -> ../kanallar linki)
+/groups
+
+# Kanal kompozisyon kaydı (scripts/link-channels.mjs üretir)
+core/engine-remotion/src/compositions/registry.gen.tsx
+
+# Kisisel profil (studio-onboarding yazar)
+profile/
+
+# export-starter isareti; yalniz yerel hedefte durur
+.starter-export

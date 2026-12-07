@@ -1,0 +1,31 @@
+{
+  "name": "media-studio-engine",
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.290",
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "postprocessing": "6.37.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.12",
+    "@types/three": "0.175.0",
+    "typescript": "5.8.3"
+  },
+  "scripts": {
+    "channels": "node scripts/link-channels.mjs",
+    "prestudio": "npm run channels",
+    "studio": "remotion studio src/index.ts",
+    "prerender": "npm run channels",
+    "render": "node scripts/render-chunk.mjs",
+    "pretypecheck": "npm run channels",
+    "typecheck": "tsc --noEmit"
+  }
+}

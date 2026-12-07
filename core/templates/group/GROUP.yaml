@@ -1,0 +1,48 @@
+id: _template
+name: "Ornek Grup"
+rota_group: "@ornek-grup"
+language: tr
+engine: remotion-threejs
+engine_tool: ""
+style:
+  primary: ""
+  allow_alternatives: true
+rights:
+  mode: "original-or-licensed"
+  check_translation_and_adaptation: true
+  check_audio_recording_rights: true
+flexible_duration: true
+audience:
+  locale: tr-TR
+  addressing: "samimi-sen"
+  tone: "sade, merakli, gozlemci"
+  humor_level: light
+  narrative_style: "hikaye-ve-gozlem"
+  engagement_hook: "dusunduren-soru"
+voice:
+  provider: elevenlabs
+  voice_id: ""
+  target_lufs: -14
+deliverables:
+  - vertical
+platforms:
+  youtube:
+    enabled: true
+    handle: "@ornek-grup"
+    format: shorts
+    privacy: public
+    playlist: ""
+    first_comment: true
+    ai_disclosure: true
+  instagram:
+    enabled: true
+    handle: "@ornek-grup"
+    format: reels
+    max_sec: 90
+  tiktok:
+    enabled: true
+    handle: "@ornek-grup"
+    format: video
+    mode: draft
+    privacy: SELF_ONLY
+    ai_disclosure: true
